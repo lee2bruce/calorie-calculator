@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Calorie Calculator",
+  "short_name": "Calories",
+  "description": "Track everyday Indian foods, calories and macros.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#E3E3E6",
+  "theme_color": "#7B1E34",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
